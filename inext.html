@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interior Design Layout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="home.css">
+</head>
+<style>
+
+/* MAIN BAR */
+
+.nxh-mainbar-inner {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  height: 64px;
+  max-width: 1290px;
+  margin: 0 auto;
+}
+
+.nxh-logo {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.nxh-nav ul {
+  display: flex;
+  gap: 22px;
+  list-style: none;
+  justify-content: center;
+}
+
+.nxh-nav a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+  letter-spacing: 1px;
+}
+
+.nxh-nav a.active {
+  color: #ff3b30;
+}
+
+.nxh-search input {
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+
+/* HAMBURGER */
+.nxh-hamburger {
+  display: none;
+  font-size: 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* MOBILE MENU */
+.nxh-mobile-menu {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 280px;
+  background: #fff;
+  padding: 20px;
+  transform: translateX(-100%);
+  transition: 0.3s ease;
+  z-index: 1000;
+}
+
+.nxh-mobile-menu.active {
+  transform: translateX(0);
+}
+
+.nxh-close {
+  font-size: 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.nxh-mobile-search input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.nxh-mobile-nav ul {
+  list-style: none;
+}
+
+.nxh-mobile-nav li {
+  margin-bottom: 16px;
+}
+
+.nxh-mobile-nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+}
+.nxh-logo img {
+  max-height: 42px;
+  width: auto;
+  display: block;
+}
+/* RESPONSIVE */
+@media (max-width: 1500px) {
+.nxh-mainbar-inner {
+  max-width:1140px;
+}
+}
+@media (max-width: 1029px) {
+  .nxh-nav,
+  .nxh-search {
+    display: none;
+  }
+.nxh-mainbar-inner{
+        display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    max-width: 1140px;
+    margin: 0 21px;
+}
+
+  .nxh-hamburger {
+    display: block;
+  }
+
+  .nxh-mainbar-inner {
+    grid-template-columns: auto 1fr;
+  }
+}
+</style>
+<body>
+<header class="nxh-header">
+  <div class="nxh-mainbar">
+    <div class="nxh-mainbar-inner">
+      <button class="nxh-hamburger" aria-label="Open Menu">☰</button>
+
+    <div class="nxh-logo">
+  <img src="https://nexorahub.org/wp-content/uploads/2021/05/Logo-Size-333x79-1.png"
+       alt="Nexora Hub Logo">
+</div>
+
+
+      <nav class="nxh-nav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#" class="active">What to Buy?</a></li>
+          <li><a href="#">Bedroom</a></li>
+          <li><a href="#">Living Room</a></li>
+          <li><a href="#">Kitchen</a></li>
+          <li><a href="#">Bathroom</a></li>
+          <li><a href="#">Outdoor</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </nav>
+
+      <form class="nxh-search">
+        <input type="text" placeholder="Search here">
+      </form>
+    </div>
+  </div>
+</header>
+<!-- MOBILE SIDEBAR -->
+<aside class="nxh-mobile-menu">
+  <button class="nxh-close">✕</button>
+
+  <form class="nxh-mobile-search">
+    <input type="text" placeholder="Search here">
+  </form>
+
+  <nav class="nxh-mobile-nav">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">What to Buy?</a></li>
+      <li><a href="#">Bedroom</a></li>
+      <li><a href="#">Living Room</a></li>
+      <li><a href="#">Kitchen</a></li>
+      <li><a href="#">Bathroom</a></li>
+      <li><a href="#">Outdoor</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+</aside>
+
+<div class="container">
+    <div class="line">  <h4 class="section-title">⚡ TRENDING</h4></div>
+  <div class="grid">
+    <!-- LEFT COLUMN -->
+    <aside class="trending">
+    
+
+      <div class="post">
+        <img src="https://nexorahub.org/wp-content/uploads/2025/09/Interior-Design-Trends-370x247.webp">
+        <span class="category">Bedroom · Appliances</span>
+        <h3>Illuminate Your Rooms with the 8 Best Floor Lamps</h3>
+      </div>
+
+      <div class="post">
+        <img src="https://nexorahub.org/wp-content/uploads/2025/09/Interior-Design-Trends-370x247.webp">
+        <span class="category">Bathroom · Gadgets</span>
+        <h3>Best Shower Heads 2026 For Instant Bathroom Upgrades</h3>
+      </div>
+    </aside>
+
+    <!-- CENTER COLUMN -->
+    <main class="featured">
+      <img src="https://nexorahub.org/wp-content/uploads/2025/09/Interior-Design-Trends-370x247.webp">
+
+      <div class="tags">
+        <span>Interior Design</span>
+        <span>Bedroom</span>
+        <span>Living Room</span>
+      </div>
+
+      <h1>
+        9 Stunning Interior Design Trends & Styles 2026 From Modern to Minimalist
+      </h1>
+
+      <p class="meta">
+        By Anna Thompson · September 12, 2025
+      </p>
+    </main>
+
+    <!-- RIGHT COLUMN -->
+    <aside class="sidebar">
+
+      <div class="ad-box">
+        <span class="ad-title">Our Top Pick</span>
+        <img src="https://nexorahub.org/wp-content/uploads/2025/09/Interior-Design-Trends-370x247.webp">
+        <a href="#" class="btn">$85 at Amazon</a>
+      </div>
+
+      <div class="editor-box">
+        <h5>EDITOR'S CHOICE</h5>
+
+        <div class="mini-post">
+          <img src="https://nexorahub.org/wp-content/uploads/2025/09/Interior-Design-Trends-370x247.webp">
+          <p>32 Bathroom Tile Ideas For Elegant Interior Transformation</p>
+        </div>
+
+        <div class="mini-post">
+          <img src="https://nexorahub.org/wp-content/uploads/2025/09/Interior-Design-Trends-370x247.webp">
+          <p>22 Living Room Decor Ideas for Stylish and Practical Makeovers</p>
+        </div>
+      </div>
+
+    </aside>
+
+  </div>
+</div>
+<section id="editors-choice-section" class="container">
+
+  <h2 class="editors-choice__title">Editor’s Choice</h2>
+
+  <div class="editors-choice__grid">
+
+    <!-- FEATURED POST -->
+    <div class="featured-post" id="featured-post-main">
+      <img class="featured-post__image"
+           src="https://nexorahub.org/wp-content/uploads/2025/09/Interior-Design-Trends-370x247.webp"
+           alt="Living Room Design">
+
+      <div class="featured-post__content">
+        <span class="featured-post__category">LIVING ROOM</span>
+        <h3 class="featured-post__title">
+          8 Small Living Room Decor Ideas Designers Recommend in 2026
+        </h3>
+      </div>
+    </div>
+
+    <!-- POSTS GRID -->
+    <div class="posts-grid" id="editors-choice-posts">
+
+      <article class="post-card" id="post-bathroom-1">
+        <img class="post-card__image" src="https://nexorahub.org/wp-content/uploads/2025/09/Interior-Design-Trends-370x247.webp">
+        <span class="post-card__category">BATHROOM</span>
+        <h4 class="post-card__title">14 Bathroom Improvement Ideas for 2026</h4>
+      </article>
+
+      <article class="post-card" id="post-bedroom-1">
+        <img class="post-card__image" src="https://nexorahub.org/wp-content/uploads/2025/09/Interior-Design-Trends-370x247.webp">
+        <span class="post-card__category">BEDROOM</span>
+        <h4 class="post-card__title">10 Small Bedroom Furniture Ideas</h4>
+      </article>
+
+      <article class="post-card" id="post-bathroom-2">
+        <img class="post-card__image" src="https://nexorahub.org/wp-content/uploads/2025/09/Interior-Design-Trends-370x247.webp">
+        <span class="post-card__category">BATHROOM</span>
+        <h4 class="post-card__title">15 Creative Bathroom Wall Decor Ideas</h4>
+      </article>
+
+      <article class="post-card" id="post-livingroom-1">
+        <img class="post-card__image" src="https://nexorahub.org/wp-content/uploads/2025/09/Interior-Design-Trends-370x247.webp">
+        <span class="post-card__category">LIVING ROOM</span>
+        <h4 class="post-card__title">15 Living Room Drapes and Curtains</h4>
+      </article>
+
+      <article class="post-card" id="post-bathroom-3">
+        <img class="post-card__image" src="https://nexorahub.org/wp-content/uploads/2025/09/Interior-Design-Trends-370x247.webp">
+        <span class="post-card__category">BATHROOM</span>
+        <h4 class="post-card__title">32 Bathroom Tile Ideas</h4>
+      </article>
+
+      <article class="post-card" id="post-bathroom-4">
+        <img class="post-card__image" src="https://nexorahub.org/wp-content/uploads/2025/09/Interior-Design-Trends-370x247.webp">
+        <span class="post-card__category">BATHROOM</span>
+        <h4 class="post-card__title">28 Small Bathroom Ideas</h4>
+      </article>
+
+    </div>
+  </div>
+
+  <div id="editors-choice-more">
+    <button class="editors-choice__button">MORE</button>
+  </div>
+
+</section>
+<section class="team-section">
+  <div class="container team-grid">
+
+    <!-- Left Content -->
+    <div class="team-mission">
+      <h2>Our Mission</h2>
+      <p>
+        We’re here to help you achieve your home improvement dreams. From
+        that first spark of inspiration to the final finishing touch, we
+        provide the expert guidance you need to bring your vision to life.
+        Whatever the project, Nexora Hub shows you how to share fresh ideas,
+        stimulate creativity, and deliver know-how.
+      </p>
+      <a href="#" class="team-link">About Nexora</a>
+    </div>
+
+    <!-- Right Content -->
+    <div class="team-members">
+      <h2>Meet Our Team</h2>
+      <p class="team-subtitle">
+        Meet the editorial board who share an obsession like you, for a life
+        well-lived, indoors and out, turning your home improvement goals into
+        a reality.
+      </p>
+
+      <div class="team-cards">
+        <div class="team-card">
+          <img src="https://nexorahub.org/wp-content/uploads/2025/12/Zelle-Pascall-e1765973165384.png" alt="">
+          <h4>Zelle Pascall</h4>
+          <span>Senior Design Director and Graphics Manager</span>
+        </div>
+
+        <div class="team-card">
+          <img src="https://nexorahub.org/wp-content/uploads/2025/12/Zelle-Pascall-e1765973165384.png" alt="">
+          <h4>Paisley Tomlinson</h4>
+          <span>Product Researcher, Tester</span>
+        </div>
+
+        <div class="team-card">
+          <img src="https://nexorahub.org/wp-content/uploads/2025/12/Zelle-Pascall-e1765973165384.png" alt="">
+          <h4>David Walker</h4>
+          <span>Contributing Writer, Developer</span>
+        </div>
+
+        <div class="team-card">
+          <img src="https://nexorahub.org/wp-content/uploads/2025/12/Zelle-Pascall-e1765973165384.png" alt="">
+          <h4>Olivia Blaze</h4>
+          <span>Senior Content Writer and Editor</span>
+        </div>
+      </div>
+
+      <a href="#" class="team-link">Meet the rest of the team</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="lp-posts-section">
+  <div class="container">
+    <div class="lp-posts-grid">
+
+      <!-- LEFT CONTENT -->
+      <div class="lp-posts-left">
+        <h2 class="lp-section-title">Latest Posts</h2>
+
+        <article class="lp-post-item">
+          <img src="https://nexorahub.org/wp-content/uploads/2025/11/shower-heads-370x247.webp" alt="">
+          <div class="lp-post-content">
+            <span class="lp-post-category">Bathroom</span>
+            <h3 class="lp-post-title">
+              <a href="#">32 Bathroom Tile Ideas For Elegant Interior Transformation</a>
+            </h3>
+          </div>
+        </article>
+
+        <article class="lp-post-item">
+          <img src="https://nexorahub.org/wp-content/uploads/2025/11/shower-heads-370x247.webp" alt="">
+          <div class="lp-post-content">
+            <span class="lp-post-category">Living Room</span>
+            <h3 class="lp-post-title">
+              <a href="#">22 Living Room Decor Ideas for Stylish and Practical Makeovers</a>
+            </h3>
+          </div>
+        </article>
+
+        <article class="lp-post-item">
+          <img src="https://nexorahub.org/wp-content/uploads/2025/11/shower-heads-370x247.webp" alt="">
+          <div class="lp-post-content">
+            <span class="lp-post-category">Outdoor</span>
+            <h3 class="lp-post-title">
+              <a href="#">14 Worth Trying Patio Privacy Ideas to Relax in the Outdoors</a>
+            </h3>
+          </div>
+        </article>
+
+        <!-- PAGINATION -->
+        <div class="lp-pagination">
+          <a href="#" class="lp-page-btn active">1</a>
+          <a href="#" class="lp-page-btn">2</a>
+          <a href="#" class="lp-page-btn">3</a>
+          <span class="lp-page-dots">…</span>
+          <a href="#" class="lp-page-btn">Next</a>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDEBAR -->
+      <aside class="lp-posts-right">
+        <div class="lp-sticky-box">
+          <img src="https://nexorahub.org/wp-content/uploads/2025/11/shower-heads-370x247.webp"
+               alt="" class="lp-featured-img">
+
+          <h4 class="lp-sidebar-title">Editor Picks</h4>
+
+          <ul class="lp-sidebar-list">
+            <li><a href="#">Best Shower Heads 2024 for Instant Bathroom Upgrades</a></li>
+            <li><a href="#">Top 15 Expert Tested Countertop Appliances</a></li>
+            <li><a href="#">Illuminate Your Rooms with the Best Floor Lamps</a></li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+<script src="menu.js"></script>
+</body>
+</html>
